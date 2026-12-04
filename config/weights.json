@@ -1,0 +1,11 @@
+{
+  "matchup": 1.0,
+  "blind": 0.7,
+  "synergy": 0.4,
+  "composition": 0.6,
+  "vsTeam": 0.5,
+  "power": 0.8,
+  "mastery": 1.2,
+  "matchupShrinkGames": 40,
+  "powerShrinkGames": 300
+}
